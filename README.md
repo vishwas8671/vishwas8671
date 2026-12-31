@@ -107,6 +107,27 @@
 </p>
 
 
+### 📅 My Contribution Calendar
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/vishwas8671" width="100%" alt="GitHub Contribution Calendar"/>
+</p>
+
+
+
+### 📂 Featured Repositories
+
+<p align="center">
+  <a href="https://github.com/vishwas8671?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishwas8671&repo=VulnShield---Vulnerability-Management-System&theme=tokyonight" />
+  </a>
+  <a href="https://github.com/vishwas8671?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishwas8671&repo=EduAI-AI-Powered-Learning-Interview&theme=tokyonight" />
+  </a>
+</p>
+
+
+
 ### 📌 Profile Metrics
 
 <p align="center">
