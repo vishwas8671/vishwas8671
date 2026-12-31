@@ -82,6 +82,10 @@
 
 ---
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vishwas8671/vishwas8671/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+</p>
+
 ### 🏆 Coding Profiles & Achievements
 
 - 💡 350+ Coding Problems Solved
