@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Vishwas</h1>
-<h3 align="center">Full Stack Developer | AI/ML Enthusiast | Software Engineer</h3>
+<h3 align="center">Full Stack Developer | AI/ML Enthusiast | Seeking Software Engineer Role</h3>
 
 <p align="center">
   <a href="https://github.com/vishwas8671">
