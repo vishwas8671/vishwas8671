@@ -1,4 +1,9 @@
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Vishwas+%F0%9F%91%8B;Full+Stack+Developer;AI%2FML+Enthusiast;Open+Source+Contributor;Building+Ideas+Into+Reality+%F0%9F%9A%80" />
+</p>
+
+
 <h1 align="center">Hi 👋, I'm Vishwas</h1>
 <h3 align="center">Full Stack Developer | AI/ML Enthusiast | Seeking Software Engineer Role</h3>
 
@@ -82,9 +87,52 @@
 
 ---
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://raw.githubusercontent.com/vishwas8671/vishwas8671/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+</p> -->
+
+
+
+### 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=vishwas8671&theme=tokyonight&no-frame=true&row=1&column=7" width="100%" />
 </p>
+
+
+### 📊 My Coding Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishwas8671&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%"/>
+</p>
+
+
+### 📌 Profile Metrics
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/vishwas8671?style=for-the-badge&logo=github&label=Followers"/>
+  <img src="https://img.shields.io/github/stars/vishwas8671?style=for-the-badge&logo=github&label=Total%20Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=vishwas8671&style=for-the-badge&color=blue&label=PROFILE+VIEWS"/>
+</p>
+
+
+
+### 🔭 Currently Working On
+
+- Building AI-powered applications using LLMs and RAG.
+- Developing scalable full-stack web applications.
+- Practicing DSA and solving coding challenges.
+- Exploring Agentic AI and modern backend architectures.
+- Contributing to open-source projects.
+
+
+
+### 💬 Developer Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
 
 ### 🏆 Coding Profiles & Achievements
 
